@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   title: "Prime Bites - Premium Food Delivery",
   description:
     "Experience culinary excellence with every bite. Gourmet burgers, pizza, jollof rice, shawarma, and more delivered fresh to your door.",
-  generator: "v0.app",
+
   icons: {
     icon: [
       {
